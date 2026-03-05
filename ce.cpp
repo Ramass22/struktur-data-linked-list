@@ -1,38 +1,4 @@
 
-// #include <iostream>
-// using namespace std;
-
-// struct Node{
-//     int data;
-//     Node* next;
-// }; // <-- harus ada titik koma
-
-// void insertFirst(Node*& head, int value){
-//     Node* newNode = new Node;
-//     newNode->data = value;
-//     newNode->next = head;
-//     head = newNode;
-// }
-
-// int main(){
-//     Node* head = NULL; // awalnya kosong
-
-//     // isi data
-//     insertFirst(head, 50);
-//     insertFirst(head, 70);
-
-//     Node* temp = head;
-
-//     while (temp != NULL) {
-//         cout << temp->data;
-//         if (temp->next != NULL) {
-//             cout << " -> ";
-//         }
-//         temp = temp->next;
-//     }
-
-//     return 0;
-// }
 #include <iostream>
 using namespace std;
 
